@@ -18,7 +18,7 @@ from tensorflow.keras.regularizers import l2
 from tensorflow.keras.callbacks import ReduceLROnPlateau
 
 # Load the data
-data = pd.read_csv('/export/livia/home/vision/Nmehregan/vae/INLAN-Localization/ceiling_data/RSS_data.csv')
+data = pd.read_csv('/export/livia/home/vision/Nmehregan/projects/Indoor-Localization/Data/ceiling_data/RSS_data.csv')
 
 # Vectors for each receiver
 X_rx0 = data[['Py0', 'Pz0', 'rx0_x', 'rx0_y']].values
