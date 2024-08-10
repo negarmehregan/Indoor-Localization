@@ -189,8 +189,8 @@ def process_dataset(file_path, output_dir, threshold_multiplier):
     plt.show()
 
 # Process square dataset
-file_path = '/export/livia/home/vision/Nmehregan/vae/INLAN-Localization/Square configuration/RSS_data_square.csv'
-output_dir = 'inlan_square'
+file_path = '/export/livia/home/vision/Nmehregan/projects/Indoor-Localization/Data/Square configuration/RSS_data_square.csv'
+output_dir = 'square1'
 threshold_multiplier = 1.2
 
 process_dataset(file_path, output_dir, threshold_multiplier)
