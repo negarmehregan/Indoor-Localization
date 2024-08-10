@@ -189,8 +189,8 @@ def process_dataset(file_path, output_dir, threshold_multiplier):
     plt.show()
 
 # Process ceiling dataset
-file_path = '/export/livia/home/vision/Nmehregan/vae/INLAN-Localization/ceiling_data/RSS_data.csv'
-output_dir = 'inlan_ceiling'
+file_path = '/export/livia/home/vision/Nmehregan/projects/Indoor-Localization/Data/ceiling_data/RSS_data.csv'
+output_dir = 'ceiling1'
 threshold_multiplier = 2
 
 process_dataset(file_path, output_dir, threshold_multiplier)

@@ -189,8 +189,8 @@ def process_dataset(file_path, output_dir, threshold_multiplier):
     plt.show()
 
 # Process cross dataset
-file_path = '/export/livia/home/vision/Nmehregan/vae/INLAN-Localization/Cross configuration/RSS_data_cross.csv'
-output_dir = 'inlan_cross'
+file_path = '/export/livia/home/vision/Nmehregan/projects/Indoor-Localization/Data/Cross configuration/RSS_data_cross.csv'
+output_dir = 'cross1'
 threshold_multiplier = 1.2
 
 process_dataset(file_path, output_dir, threshold_multiplier)
